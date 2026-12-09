@@ -82,3 +82,64 @@ a{color:inherit}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 @media(max-width:575px){.hero{align-items:center}.card-work .meta p{display:none}}
+
+
+/* Professional Google Drive Portfolio Card */
+
+.drive-card {
+    display: block;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    background: transparent;
+}
+
+.drive-project {
+    min-height: 280px;
+    height: 100%;
+    padding: 30px;
+    background: linear-gradient(145deg, #191919, #302820);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    transition: all 0.35s ease;
+}
+
+.drive-card:hover .drive-project {
+    transform: translateY(-6px);
+    background: linear-gradient(145deg, #292929, #493722);
+}
+
+.drive-icon {
+    margin-bottom: 20px;
+}
+
+.drive-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #e8b04a;
+    margin-bottom: 12px;
+}
+
+.drive-project h3 {
+    font-size: 25px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.drive-project p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #ccc;
+}
+
+.drive-cta {
+    display: inline-block;
+    margin-top: 12px;
+    color: #e8b04a;
+    font-weight: 600;
+    font-size: 14px;
+}
